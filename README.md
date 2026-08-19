@@ -26,6 +26,11 @@ Cifras de proyectos reales en producción, no ejercicios de práctica.
 - **Software** — aplicaciones web full stack con control de acceso por rol, a medida de cada proceso.
 - **Cloud** — arquitectura y despliegue en Azure, Supabase y Render.
 
+#### Proyecto destacado
+
+**[Accidentes de Tránsito — Perú 2020-2021](https://github.com/sergiocarbajal421-alt/accidentes-transito)** — análisis interactivo de 3,832 accidentes (INEI): mapa de riesgo 3D, priorización por departamento y evolución temporal, contado como storytelling en vez de un dashboard de filtros sueltos. React + Vite + deck.gl, CI con GitHub Actions.
+→ [Código](https://github.com/sergiocarbajal421-alt/accidentes-transito) · [Demo en vivo](https://accidentes-web.onrender.com)
+
 #### Stack
 
 Python · SQL · Pandas · React · FastAPI · Docker · Azure · Power BI
